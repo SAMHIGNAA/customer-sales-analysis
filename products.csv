@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_price
+1,Laptop,Electronics,45000
+2,Smartphone,Electronics,22000
+3,Headphones,Electronics,3500
+4,LED TV,Electronics,35000
+5,Formal Shirt,Clothing,1800
+6,Jeans,Clothing,2500
+7,Sneakers,Clothing,4000
+8,Sofa Set,Furniture,28000
+9,Dining Table,Furniture,18000
+10,Office Chair,Furniture,8500
+11,Rice 10kg,Grocery,950
+12,Cooking Oil,Grocery,600
+13,Protein Powder,Health,2800
+14,Vitamins,Health,1200
+15,Novel Book,Books,450
